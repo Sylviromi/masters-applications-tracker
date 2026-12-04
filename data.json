@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "engineering:Deggendorf Institute of Technology",
+    "category": "engineering",
+    "deadline": "2026-11-15",
+    "university": "Deggendorf Institute of Technology",
+    "programme": "Automotive Software Engineering, MEng",
+    "window": "15 October - 15 November",
+    "notes": "All countries, deadline today",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9841/#registration"
+  },
+  {
+    "id": "engineering:Heidelberg University",
+    "category": "engineering",
+    "deadline": "2026-11-15",
+    "university": "Heidelberg University",
+    "programme": "Master of Science in Scientific Computing",
+    "window": "1 October - 15 November",
+    "notes": "Summer semester, Non-EU, deadline today",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4443/#registration"
+  },
+  {
+    "id": "engineering:Otto von Guericke University Magdeburg",
+    "category": "engineering",
+    "deadline": "2026-11-15",
+    "university": "Otto von Guericke University Magdeburg",
+    "programme": "Digital Engineering (DigiEng)",
+    "window": "15 October - 15 November",
+    "notes": "Summer semester, All countries, deadline today",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4427/#registration"
+  },
+  {
+    "id": "engineering:Saarland University",
+    "category": "engineering",
+    "deadline": "2026-11-15",
+    "university": "Saarland University",
+    "programme": "Bioinformatics",
+    "window": "15 November",
+    "notes": "Non-EU, deadline today, recommended date, not a hard deadline",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11000/#registration"
+  },
+  {
+    "id": "engineering:South Westphalia University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2026-11-15",
+    "university": "South Westphalia University of Applied Sciences",
+    "programme": "MSc Advanced Engineering & Engineering Management",
+    "window": "15 November",
+    "notes": "Summer semester, Non-EU, deadline today",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4062/#registration"
+  },
+  {
+    "id": "engineering:Ulm University",
+    "category": "engineering",
+    "deadline": "2026-11-15",
+    "university": "Ulm University",
+    "programme": "Master of Science in Artificial Intelligence for Connected Industries",
+    "window": "15 October to 15 November",
+    "notes": "Summer semester, Applicant group not stated, deadline today",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11030/#registration"
+  },
+  {
+    "id": "engineering:University of Bayreuth",
+    "category": "engineering",
+    "deadline": "2026-11-15",
+    "university": "University of Bayreuth",
+    "programme": "Scientific Computing",
+    "window": "1 September - 15 November",
+    "notes": "Summer semester, All countries, deadline today",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5244/#registration"
+  },
+  {
+    "id": "engineering:Dresden University of Technology",
+    "category": "engineering",
+    "deadline": "2026-11-30",
+    "university": "Dresden University of Technology",
+    "programme": "Geoinformatics",
+    "window": "1 October - 30 November",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11054/#registration"
+  },
+  {
+    "id": "engineering:Hof University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2026-11-30",
+    "university": "Hof University of Applied Sciences",
+    "programme": "Applied Research in Computer Science (MSc)",
+    "window": "5 November - 30 November",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6236/#registration"
+  },
+  {
+    "id": "engineering:Leibniz University Hannover",
+    "category": "engineering",
+    "deadline": "2026-11-30",
+    "university": "Leibniz University Hannover",
+    "programme": "AI-Driven Mechatronics and Robotics (Mechatronics and Robotics Study Track)",
+    "window": "15 October - 30 November",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10548/#registration"
+  },
+  {
+    "id": "engineering:Paderborn University",
+    "category": "engineering",
+    "deadline": "2026-11-30",
+    "university": "Paderborn University",
+    "programme": "Master of Science in Computer Engineering",
+    "window": "30 November",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5625/#registration"
+  },
+  {
+    "id": "engineering:Stralsund University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2026-11-30",
+    "university": "Stralsund University of Applied Sciences",
+    "programme": "Renewable Energy and E-Mobility (REEM)",
+    "window": "30 November",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6455/#registration"
+  },
+  {
+    "id": "engineering:Technical University of Munich",
+    "category": "engineering",
+    "deadline": "2026-11-30",
+    "university": "Technical University of Munich",
+    "programme": "Data Engineering and Analytics (MSc)",
+    "window": "30 November",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4713/#registration"
+  },
+  {
+    "id": "engineering:University of Applied Sciences Emden/Leer",
+    "category": "engineering",
+    "deadline": "2026-11-30",
+    "university": "University of Applied Sciences Emden/Leer",
+    "programme": "Master's in Industrial Informatics",
+    "window": "30 November",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4775/#registration"
+  },
+  {
+    "id": "engineering:University of Münster",
+    "category": "engineering",
+    "deadline": "2026-11-30",
+    "university": "University of Münster",
+    "programme": "Geoinformatics and Spatial Data Science (MSc)",
+    "window": "30 November",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3877/#registration"
+  },
+  {
+    "id": "engineering:University of Rostock",
+    "category": "engineering",
+    "deadline": "2026-11-30",
+    "university": "University of Rostock",
+    "programme": "Computational Science and Engineering (CSE)",
+    "window": "1 October - 30 November",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4593/#registration"
+  },
+  {
+    "id": "engineering:Heilbronn University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2026-12-01",
+    "university": "Heilbronn University of Applied Sciences",
+    "programme": "Intelligent Mechatronic Systems",
+    "window": "1 December",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10372/#registration"
+  },
+  {
+    "id": "engineering:Kaiserslautern University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2026-12-01",
+    "university": "Kaiserslautern University of Applied Sciences",
+    "programme": "Mechanical Engineering/Mechatronics (MSc)",
+    "window": "1 December",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4202/#registration"
+  },
+  {
+    "id": "engineering:University of Potsdam",
+    "category": "engineering",
+    "deadline": "2026-12-01",
+    "university": "University of Potsdam",
+    "programme": "Computer Science",
+    "window": "1 November - 1 December",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8305/#registration"
+  },
+  {
+    "id": "engineering:University of Regensburg",
+    "category": "engineering",
+    "deadline": "2026-12-01",
+    "university": "University of Regensburg",
+    "programme": "Computer Science",
+    "window": "15 October - 1 December",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9856/#registration"
+  },
+  {
+    "id": "engineering:Coburg University of Applied Sciences and Arts",
+    "category": "engineering",
+    "deadline": "2026-12-02",
+    "university": "Coburg University of Applied Sciences and Arts",
+    "programme": "Autonomous Driving",
+    "window": "16 May - 2 December",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9016/#registration"
+  },
+  {
+    "id": "engineering:Ostbayerische Technische Hochschule Amberg-Weiden (OTH)",
+    "category": "engineering",
+    "deadline": "2026-12-08",
+    "university": "Ostbayerische Technische Hochschule Amberg-Weiden (OTH)",
+    "programme": "Artificial Intelligence for Industrial Applications (MSc)",
+    "window": "1 November to 8 December",
+    "notes": "Summer semester, Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8977/#registration"
+  },
+  {
+    "id": "engineering:Aalen University",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "Aalen University",
+    "programme": "Master of Engineering in Electrical Engineering",
+    "window": "1 October - 15 December",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10532/#registration"
+  },
+  {
+    "id": "engineering:Dortmund University of Applied Sciences and Arts",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "Dortmund University of Applied Sciences and Arts",
+    "programme": "Master's in Medical Informatics",
+    "window": "1 September - 15 December",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10606/#registration"
+  },
+  {
+    "id": "engineering:Hochschule Bonn-Rhein-Sieg",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "Hochschule Bonn-Rhein-Sieg",
+    "programme": "Autonomous Systems (MSc)",
+    "window": "15 May to 15 December",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3799/#registration"
+  },
+  {
+    "id": "engineering:Kiel University",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "Kiel University",
+    "programme": "Master of Science in Computer Science",
+    "window": "15 December",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6148/#registration"
+  },
+  {
+    "id": "engineering:OTH Regensburg",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "OTH Regensburg",
+    "programme": "Electrical and Microsystems Engineering",
+    "window": "15 November - 15 December",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4587/#registration"
+  },
+  {
+    "id": "engineering:Ruhr-Universität Bochum",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "Ruhr-Universität Bochum",
+    "programme": "Computer Science MSc",
+    "window": "1 November - 15 December",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9673/#registration"
+  },
+  {
+    "id": "engineering:Technical University of Applied Sciences Augsburg",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "Technical University of Applied Sciences Augsburg",
+    "programme": "Electrical Engineering",
+    "window": "15 November - 15 December",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10345/#registration"
+  },
+  {
+    "id": "engineering:Technical University of Applied Sciences Würzburg-Schweinfurt (THWS)",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "Technical University of Applied Sciences Würzburg-Schweinfurt (THWS)",
+    "programme": "MSc in Artificial Intelligence",
+    "window": "15 October - 15 December",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7852/#registration"
+  },
+  {
+    "id": "engineering:Technische Hochschule Mittelhessen University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "Technische Hochschule Mittelhessen University of Applied Sciences",
+    "programme": "Control, Computer and Communications Engineering (CCCE)",
+    "window": "1 October - 15 December",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3815/#registration"
+  },
+  {
+    "id": "engineering:University of Freiburg",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "University of Freiburg",
+    "programme": "Master of Science in Computer Science",
+    "window": "1 November - 15 December",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3736/#registration"
+  },
+  {
+    "id": "engineering:University of Hildesheim",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "University of Hildesheim",
+    "programme": "Data Analytics (MSc)",
+    "window": "19 September - 15 December",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5561/#registration"
+  },
+  {
+    "id": "engineering:University of Koblenz",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "University of Koblenz",
+    "programme": "E-Government (MSc)",
+    "window": "15 December",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6924/#registration"
+  },
+  {
+    "id": "engineering:University of Passau",
+    "category": "engineering",
+    "deadline": "2026-12-15",
+    "university": "University of Passau",
+    "programme": "Master of Science in Artificial Intelligence Engineering",
+    "window": "1 November - 15 December",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7784/#registration"
+  },
+  {
+    "id": "engineering:Bremerhaven University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2026-12-31",
+    "university": "Bremerhaven University of Applied Sciences",
+    "programme": "Embedded Systems Design",
+    "window": "1 October - 31 December",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4399/#registration"
+  },
+  {
+    "id": "engineering:Albstadt-Sigmaringen University",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Albstadt-Sigmaringen University",
+    "programme": "Industrial Artificial Intelligence (IAI)",
+    "window": "1 October - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9995/#registration"
+  },
+  {
+    "id": "engineering:Anhalt University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Anhalt University of Applied Sciences",
+    "programme": "Electrical and Computer Engineering (M Eng)",
+    "window": "15 September - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8357/#registration"
+  },
+  {
+    "id": "engineering:Bauhaus-Universität Weimar",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Bauhaus-Universität Weimar",
+    "programme": "Computer Science for Digital Media",
+    "window": "1 November - 15 January",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4238/#registration"
+  },
+  {
+    "id": "engineering:Bavarian University of Business and Technology (HDBW)",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Bavarian University of Business and Technology (HDBW)",
+    "programme": "Cyber Security",
+    "window": "15 January",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7945/#registration"
+  },
+  {
+    "id": "engineering:Brandenburg University of Technology Cottbus-Senftenberg",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Brandenburg University of Technology Cottbus-Senftenberg",
+    "programme": "Artificial Intelligence",
+    "window": "1 November - 15 January",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8322/#registration"
+  },
+  {
+    "id": "engineering:Bremen University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Bremen University of Applied Sciences",
+    "programme": "MSc in Electronics Engineering",
+    "window": "15 December to 15 January",
+    "notes": "Summer semester, Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3752/#registration"
+  },
+  {
+    "id": "engineering:Catholic University of Eichstätt-Ingolstadt",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Catholic University of Eichstätt-Ingolstadt",
+    "programme": "Data Science",
+    "window": "1 December – 15 January",
+    "notes": "Winter semester, Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10360/#registration"
+  },
+  {
+    "id": "engineering:Chemnitz University of Technology",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Chemnitz University of Technology",
+    "programme": "Advanced and Computational Mathematics – International Master's Programme",
+    "window": "15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4770/#registration"
+  },
+  {
+    "id": "engineering:FAU Erlangen-Nürnberg",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "FAU Erlangen-Nürnberg",
+    "programme": "Information and Communication Technology MSc",
+    "window": "15 September - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6146/#registration"
+  },
+  {
+    "id": "engineering:Hochschule Bielefeld – University of Applied Sciences and Arts (HSBI)",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Hochschule Bielefeld – University of Applied Sciences and Arts (HSBI)",
+    "programme": "MSc Data Science (Research Master's)",
+    "window": "1 December - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9725/#registration"
+  },
+  {
+    "id": "engineering:Karlsruhe University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Karlsruhe University of Applied Sciences",
+    "programme": "Sensor Systems Technology (SSTM)",
+    "window": "15 January",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3758/#registration"
+  },
+  {
+    "id": "engineering:Kempten University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Kempten University of Applied Sciences",
+    "programme": "Electrical Engineering",
+    "window": "15 November - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4140/#registration"
+  },
+  {
+    "id": "engineering:Kiel University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Kiel University of Applied Sciences",
+    "programme": "Battery Technologies",
+    "window": "1 November - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10623/#registration"
+  },
+  {
+    "id": "engineering:RheinMain University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "RheinMain University of Applied Sciences",
+    "programme": "Sustainable and Digital Aviation (MEng)",
+    "window": "15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10569/#registration"
+  },
+  {
+    "id": "engineering:Rhine-Waal University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Rhine-Waal University of Applied Sciences",
+    "programme": "Information Engineering and Computer Science, MSc",
+    "window": "15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4490/#registration"
+  },
+  {
+    "id": "engineering:Rosenheim Technical University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Rosenheim Technical University of Applied Sciences",
+    "programme": "Engineering Sciences (Mechanical & Plastics Engineering / Mechatronics / Electrical Engineering & Information Technology)",
+    "window": "1 September – 15 January",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4636/#registration"
+  },
+  {
+    "id": "engineering:Stuttgart Technical University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Stuttgart Technical University of Applied Sciences",
+    "programme": "Software Technology",
+    "window": "15 January",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9001/#registration"
+  },
+  {
+    "id": "engineering:TU Dortmund University",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "TU Dortmund University",
+    "programme": "Master of Science in Data Science",
+    "window": "2 November - 15 January",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8951/#registration"
+  },
+  {
+    "id": "engineering:Technische Hochschule Ingolstadt",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Technische Hochschule Ingolstadt",
+    "programme": "AI Engineering of Autonomous Systems",
+    "window": "15 October 2026 - 15 January 2027",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8922/#registration"
+  },
+  {
+    "id": "engineering:Technische Hochschule Nürnberg Georg Simon Ohm",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Technische Hochschule Nürnberg Georg Simon Ohm",
+    "programme": "Intelligent and Autonomous Systems",
+    "window": "15 November - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10474/#registration"
+  },
+  {
+    "id": "engineering:Technische Universität Braunschweig",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Technische Universität Braunschweig",
+    "programme": "Microelectronics Engineering: Electrical Engineering and Information Technology",
+    "window": "1 December - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11145/#registration"
+  },
+  {
+    "id": "engineering:Trier University",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Trier University",
+    "programme": "Master of Science in Data Science",
+    "window": "15 January 2027",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5351/#registration"
+  },
+  {
+    "id": "engineering:University of Bamberg",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "University of Bamberg",
+    "programme": "Master of Science in International Software Systems Science",
+    "window": "15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4521/#registration"
+  },
+  {
+    "id": "engineering:University of Bremen",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "University of Bremen",
+    "programme": "Space Sciences and Technologies – Sensing, Processing, Communication (Space-ST)",
+    "window": "1 December - 15 January",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4771/#registration"
+  },
+  {
+    "id": "engineering:University of Kassel",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "University of Kassel",
+    "programme": "Electrical Communication Engineering (MSc)",
+    "window": "1 September to 15 January",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3759/#registration"
+  },
+  {
+    "id": "engineering:University of Konstanz",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "University of Konstanz",
+    "programme": "Computer Science for Industry and Business (MSc COSIB)",
+    "window": "26 November 2026 - 15 January 2027",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10588/#registration"
+  },
+  {
+    "id": "engineering:University of Stuttgart",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "University of Stuttgart",
+    "programme": "Computational Linguistics",
+    "window": "1 December - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4239/#registration"
+  },
+  {
+    "id": "engineering:University of Tübingen",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "University of Tübingen",
+    "programme": "Computational Linguistics / Computerlinguistik",
+    "window": "15 January",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8294/#registration"
+  },
+  {
+    "id": "engineering:Universität zu Lübeck",
+    "category": "engineering",
+    "deadline": "2027-01-15",
+    "university": "Universität zu Lübeck",
+    "programme": "Artificial Intelligence",
+    "window": "1 November - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9003/#registration"
+  },
+  {
+    "id": "engineering:University of Duisburg-Essen",
+    "category": "engineering",
+    "deadline": "2027-01-31",
+    "university": "University of Duisburg-Essen",
+    "programme": "Automation and Safety",
+    "window": "1 November - 31 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6154/#registration"
+  },
+  {
+    "id": "engineering:University of Augsburg",
+    "category": "engineering",
+    "deadline": "2027-02-15",
+    "university": "University of Augsburg",
+    "programme": "Medical Information Sciences",
+    "window": "15 February",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11074/#registration"
+  },
+  {
+    "id": "engineering:HTW Berlin University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-02-28",
+    "university": "HTW Berlin University of Applied Sciences",
+    "programme": "Master's in Project Management & Data Science (MSc)",
+    "window": "1 November - 28 February",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4667/#registration"
+  },
+  {
+    "id": "engineering:Technical University of Darmstadt",
+    "category": "engineering",
+    "deadline": "2027-02-28",
+    "university": "Technical University of Darmstadt",
+    "programme": "Data and Discourse Studies",
+    "window": "28 February",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6286/#registration"
+  },
+  {
+    "id": "engineering:bbw Hochschule - University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-02-28",
+    "university": "bbw Hochschule - University of Applied Sciences",
+    "programme": "Business Engineering in Digital Transformation",
+    "window": "28 February",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10529/#registration"
+  },
+  {
+    "id": "engineering:ESCP Berlin Campus",
+    "category": "engineering",
+    "deadline": "2027-03-01",
+    "university": "ESCP Berlin Campus",
+    "programme": "Master's in Strategy and Digital Business (MSc)",
+    "window": "1 October - 1 March",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8535/#registration"
+  },
+  {
+    "id": "engineering:Hamburg University of Technology",
+    "category": "engineering",
+    "deadline": "2027-03-01",
+    "university": "Hamburg University of Technology",
+    "programme": "Data Science",
+    "window": "1 March",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9040/#registration"
+  },
+  {
+    "id": "engineering:RWTH Aachen University",
+    "category": "engineering",
+    "deadline": "2027-03-01",
+    "university": "RWTH Aachen University",
+    "programme": "Biomedical Systems Engineering — Major of Electrical Engineering and Information Technology",
+    "window": "1 December - 1 March",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5228/#registration"
+  },
+  {
+    "id": "engineering:University of Bonn",
+    "category": "engineering",
+    "deadline": "2027-03-01",
+    "university": "University of Bonn",
+    "programme": "Life Science Informatics (b-it)",
+    "window": "1 December - 1 March",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3622/#registration"
+  },
+  {
+    "id": "engineering:Darmstadt University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-03-31",
+    "university": "Darmstadt University of Applied Sciences",
+    "programme": "Electrical Engineering and Information Technology — International Master of Science",
+    "window": "31 March",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3980/#registration"
+  },
+  {
+    "id": "engineering:Fachhochschule Wedel University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-03-31",
+    "university": "Fachhochschule Wedel University of Applied Sciences",
+    "programme": "IT Engineering (MSc)",
+    "window": "16 September - 31 March",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4632/#registration"
+  },
+  {
+    "id": "engineering:Kühne Logistics University",
+    "category": "engineering",
+    "deadline": "2027-03-31",
+    "university": "Kühne Logistics University",
+    "programme": "Master of Science in Business Analytics and Data Science",
+    "window": "1 November - 31 March",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10510/#registration"
+  },
+  {
+    "id": "engineering:Nordhausen University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-03-31",
+    "university": "Nordhausen University of Applied Sciences",
+    "programme": "Computer Engineering for IoT Systems",
+    "window": "1 November - 31 March",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9012/#registration"
+  },
+  {
+    "id": "engineering:University of Hamburg",
+    "category": "engineering",
+    "deadline": "2027-03-31",
+    "university": "University of Hamburg",
+    "programme": "Manuscript Cultures",
+    "window": "15 February - 31 March",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6934/#registration"
+  },
+  {
+    "id": "engineering:University of Applied Sciences Jena",
+    "category": "engineering",
+    "deadline": "2027-04-01",
+    "university": "University of Applied Sciences Jena",
+    "programme": "Scientific Instrumentation — AI-Driven Design, Sensors and Optics",
+    "window": "1 December - 1 April",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3796/#registration"
+  },
+  {
+    "id": "engineering:Frankfurt University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-04-15",
+    "university": "Frankfurt University of Applied Sciences",
+    "programme": "Information Technology (IT)",
+    "window": "15 April",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3904/#registration"
+  },
+  {
+    "id": "engineering:TU Bergakademie Freiberg",
+    "category": "engineering",
+    "deadline": "2027-04-15",
+    "university": "TU Bergakademie Freiberg",
+    "programme": "Advanced Materials Analysis",
+    "window": "1 January - 15 April",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5403/#registration"
+  },
+  {
+    "id": "engineering:University of Applied Sciences Ravensburg-Weingarten",
+    "category": "engineering",
+    "deadline": "2027-04-15",
+    "university": "University of Applied Sciences Ravensburg-Weingarten",
+    "programme": "Electrical Engineering and Embedded Systems",
+    "window": "15 February - 15 April",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4201/#registration"
+  },
+  {
+    "id": "engineering:University of Göttingen",
+    "category": "engineering",
+    "deadline": "2027-04-15",
+    "university": "University of Göttingen",
+    "programme": "Applied Computer Science (MSc)",
+    "window": "15 April",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4700/#registration"
+  },
+  {
+    "id": "engineering:University of Oldenburg",
+    "category": "engineering",
+    "deadline": "2027-04-15",
+    "university": "University of Oldenburg",
+    "programme": "European Master's in Renewable Energy (EMRE)",
+    "window": "15 January - 15 April",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8328/#registration"
+  },
+  {
+    "id": "engineering:RPTU University Kaiserslautern-Landau",
+    "category": "engineering",
+    "deadline": "2027-04-30",
+    "university": "RPTU University Kaiserslautern-Landau",
+    "programme": "Automation & Control (A&C)",
+    "window": "1 November - 30 April",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4818/#registration"
+  },
+  {
+    "id": "engineering:University of Siegen",
+    "category": "engineering",
+    "deadline": "2027-04-30",
+    "university": "University of Siegen",
+    "programme": "Computer Science",
+    "window": "1 January - 30 April",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4591/#registration"
+  },
+  {
+    "id": "engineering:Technische Hochschule Lübeck",
+    "category": "engineering",
+    "deadline": "2027-05-01",
+    "university": "Technische Hochschule Lübeck",
+    "programme": "Biomedical Engineering, Master of Science",
+    "window": "1 January - 1 May",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4162/#registration"
+  },
+  {
+    "id": "engineering:HWR Berlin (Berlin School of Economics and Law)",
+    "category": "engineering",
+    "deadline": "2027-05-15",
+    "university": "HWR Berlin (Berlin School of Economics and Law)",
+    "programme": "Business Intelligence and Process Management (MSc)",
+    "window": "15 March - 15 May",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4529/#registration"
+  },
+  {
+    "id": "engineering:Ludwig-Maximilians-Universität München",
+    "category": "engineering",
+    "deadline": "2027-05-15",
+    "university": "Ludwig-Maximilians-Universität München",
+    "programme": "Master of Science Epidemiology",
+    "window": "1 February 2027 - 15 May 2027",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4415/#registration"
+  },
+  {
+    "id": "engineering:Mittweida University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-05-15",
+    "university": "Mittweida University of Applied Sciences",
+    "programme": "Applied Mathematics for Network and Data Sciences",
+    "window": "15 May",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4417/#registration"
+  },
+  {
+    "id": "engineering:University of Hohenheim",
+    "category": "engineering",
+    "deadline": "2027-05-15",
+    "university": "University of Hohenheim",
+    "programme": "Master of Science in Economics with Data Science",
+    "window": "15 May",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4434/#registration"
+  },
+  {
+    "id": "engineering:EBS Universität für Wirtschaft und Recht",
+    "category": "engineering",
+    "deadline": "2027-05-30",
+    "university": "EBS Universität für Wirtschaft und Recht",
+    "programme": "Master's in Business Analytics and AI (MSc)",
+    "window": "30 May",
+    "notes": "Non-EU, recommended date, not a hard deadline",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8556/#registration"
+  },
+  {
+    "id": "engineering:Freie Universität Berlin",
+    "category": "engineering",
+    "deadline": "2027-05-31",
+    "university": "Freie Universität Berlin",
+    "programme": "Master of Science in Bioinformatics",
+    "window": "15 April - 31 May",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4724/#registration"
+  },
+  {
+    "id": "engineering:Fulda University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-05-31",
+    "university": "Fulda University of Applied Sciences",
+    "programme": "Data Science",
+    "window": "1 May to 31 May",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8953/#registration"
+  },
+  {
+    "id": "engineering:University of Technology Nuremberg",
+    "category": "engineering",
+    "deadline": "2027-05-31",
+    "university": "University of Technology Nuremberg",
+    "programme": "AI & Robotics (MSc)",
+    "window": "1 March - 31 May",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9894/#registration"
+  },
+  {
+    "id": "engineering:Bingen University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-06-01",
+    "university": "Bingen University of Applied Sciences",
+    "programme": "Master of Science in Computer Science",
+    "window": "1 May - 1 June",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8324/#registration"
+  },
+  {
+    "id": "engineering:Bochum University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-06-15",
+    "university": "Bochum University of Applied Sciences",
+    "programme": "Mechatronics",
+    "window": "15 June",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11062/#registration"
+  },
+  {
+    "id": "engineering:Osnabrück University",
+    "category": "engineering",
+    "deadline": "2027-06-15",
+    "university": "Osnabrück University",
+    "programme": "Cognitive Computing",
+    "window": "15 June",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10334/#registration"
+  },
+  {
+    "id": "engineering:Pforzheim University",
+    "category": "engineering",
+    "deadline": "2027-06-15",
+    "university": "Pforzheim University",
+    "programme": "Digital Business Management (MSc)",
+    "window": "15 June",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9180/#registration"
+  },
+  {
+    "id": "engineering:Reutlingen University",
+    "category": "engineering",
+    "deadline": "2027-06-15",
+    "university": "Reutlingen University",
+    "programme": "ESB Business School: Global Management and Digital Competencies (Master of Science)",
+    "window": "15 June",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3775/#registration"
+  },
+  {
+    "id": "engineering:University of Cologne",
+    "category": "engineering",
+    "deadline": "2027-06-15",
+    "university": "University of Cologne",
+    "programme": "Information Systems – Master of Science",
+    "window": "15 April - 15 June",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5453/#registration"
+  },
+  {
+    "id": "engineering:Frankfurt School of Finance & Management",
+    "category": "engineering",
+    "deadline": "2027-06-30",
+    "university": "Frankfurt School of Finance & Management",
+    "programme": "Master of Artificial Intelligence & Data Science (MSc)",
+    "window": "30 June",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9643/#registration"
+  },
+  {
+    "id": "engineering:Bielefeld University",
+    "category": "engineering",
+    "deadline": "2027-07-15",
+    "university": "Bielefeld University",
+    "programme": "Intelligent Interactive Systems (IISY)",
+    "window": "1 June - 15 July",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9646/#registration"
+  },
+  {
+    "id": "engineering:Neu-Ulm University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-07-15",
+    "university": "Neu-Ulm University of Applied Sciences",
+    "programme": "Artificial Intelligence and Data Analytics (MSc)",
+    "window": "2 May to 15 July",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4734/#registration"
+  },
+  {
+    "id": "engineering:Offenburg University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-07-15",
+    "university": "Offenburg University of Applied Sciences",
+    "programme": "Master of Science in Communication and Media Engineering (CME)",
+    "window": "15 July",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3771/#registration"
+  },
+  {
+    "id": "engineering:Dresden International University",
+    "category": "engineering",
+    "deadline": "2027-08-14",
+    "university": "Dresden International University",
+    "programme": "Industrial Management in Microelectronics (MSc)",
+    "window": "14 August",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11135/#registration"
+  },
+  {
+    "id": "engineering:Ansbach University of Applied Sciences",
+    "category": "engineering",
+    "deadline": "2027-09-15",
+    "university": "Ansbach University of Applied Sciences",
+    "programme": "Smart Energy Systems",
+    "window": "15 September",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7252/#registration"
+  },
+  {
+    "id": "engineering:University of Applied Sciences Erfurt",
+    "category": "engineering",
+    "deadline": "2027-09-15",
+    "university": "University of Applied Sciences Erfurt",
+    "programme": "Software Engineering",
+    "window": "15 May - 15 September",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11093/#registration"
+  },
+  {
+    "id": "engineering:Furtwangen University",
+    "category": "engineering",
+    "deadline": "2027-10-15",
+    "university": "Furtwangen University",
+    "programme": "Business Consulting Master (BCM)",
+    "window": "15 October",
+    "notes": "Applicant group not stated, next cycle (2028)",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3737/#registration"
+  },
+  {
+    "id": "engineering:Detmold University of Music",
+    "category": "engineering",
+    "deadline": "2027-11-01",
+    "university": "Detmold University of Music",
+    "programme": "Music Acoustics (MSc)",
+    "window": "1 October to 1 November",
+    "notes": "Applicant group not stated, next cycle (2028)",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6213/#registration"
+  },
+  {
+    "id": "social:HWR Berlin (Berlin School of Economics and Law)",
+    "category": "social",
+    "deadline": "2026-11-15",
+    "university": "HWR Berlin (Berlin School of Economics and Law)",
+    "programme": "International Security Management",
+    "window": "15 September - 15 November",
+    "notes": "Summer semester, All countries, deadline today",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6312/#registration"
+  },
+  {
+    "id": "social:Heidelberg University",
+    "category": "social",
+    "deadline": "2026-11-15",
+    "university": "Heidelberg University",
+    "programme": "Specialised Translation and Translation Technologies",
+    "window": "15 November",
+    "notes": "All countries, deadline today",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11160/#registration"
+  },
+  {
+    "id": "social:University of Göttingen",
+    "category": "social",
+    "deadline": "2026-11-15",
+    "university": "University of Göttingen",
+    "programme": "History of Global Markets (MA)",
+    "window": "1 October to 15 November",
+    "notes": "Applicant group not stated, deadline today",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6147/#registration"
+  },
+  {
+    "id": "social:Kiel University",
+    "category": "social",
+    "deadline": "2026-11-30",
+    "university": "Kiel University",
+    "programme": "Master of Science in Environmental and Resource Economics",
+    "window": "1 October – 30 November",
+    "notes": "Summer semester, Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4506/#registration"
+  },
+  {
+    "id": "social:University of Freiburg",
+    "category": "social",
+    "deadline": "2026-11-30",
+    "university": "University of Freiburg",
+    "programme": "Master of Arts in Social Sciences (Global Studies Programme)",
+    "window": "15 September - 30 November",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3733/#registration"
+  },
+  {
+    "id": "social:HTW Berlin University of Applied Sciences",
+    "category": "social",
+    "deadline": "2026-12-01",
+    "university": "HTW Berlin University of Applied Sciences",
+    "programme": "Master's in European Economic Policy",
+    "window": "10 November - 1 December",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9619/#registration"
+  },
+  {
+    "id": "social:University of Potsdam",
+    "category": "social",
+    "deadline": "2026-12-01",
+    "university": "University of Potsdam",
+    "programme": "National and International Administration and Policy (MANIA)",
+    "window": "1 December",
+    "notes": "Summer semester, Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5376/#registration"
+  },
+  {
+    "id": "social:Technical University of Applied Sciences Würzburg-Schweinfurt (THWS)",
+    "category": "social",
+    "deadline": "2026-12-15",
+    "university": "Technical University of Applied Sciences Würzburg-Schweinfurt (THWS)",
+    "programme": "MA in International Social Work with Refugees and Migrants",
+    "window": "15 October - 15 December",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8603/#registration"
+  },
+  {
+    "id": "social:Bielefeld University",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "Bielefeld University",
+    "programme": "Interdisciplinary Studies of Science (ISoS)",
+    "window": "1 December - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6390/#registration"
+  },
+  {
+    "id": "social:European University Viadrina",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "European University Viadrina",
+    "programme": "European Studies",
+    "window": "1 December - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10999/#registration"
+  },
+  {
+    "id": "social:Furtwangen University",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "Furtwangen University",
+    "programme": "International Economics, Business & Cultural Diplomacy",
+    "window": "15 January",
+    "notes": "Applicant group not stated, recommended date, not a hard deadline",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5445/#registration"
+  },
+  {
+    "id": "social:Julius-Maximilians-Universität Würzburg",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "Julius-Maximilians-Universität Würzburg",
+    "programme": "Adult Education and Management in Lifelong Education",
+    "window": "15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9145/#registration"
+  },
+  {
+    "id": "social:Ludwigshafen University of Business and Society",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "Ludwigshafen University of Business and Society",
+    "programme": "Logistics – International Management & Consulting (MBA)",
+    "window": "1 October - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4541/#registration"
+  },
+  {
+    "id": "social:Otto von Guericke University Magdeburg",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "Otto von Guericke University Magdeburg",
+    "programme": "European Studies (MA)",
+    "window": "15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3986/#registration"
+  },
+  {
+    "id": "social:Paderborn University",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "Paderborn University",
+    "programme": "BeNeLux Studies",
+    "window": "15 January",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11047/#registration"
+  },
+  {
+    "id": "social:Rhine-Waal University of Applied Sciences",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "Rhine-Waal University of Applied Sciences",
+    "programme": "International Management and Psychology, MSc",
+    "window": "15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4491/#registration"
+  },
+  {
+    "id": "social:Ruhr-Universität Bochum",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "Ruhr-Universität Bochum",
+    "programme": "History & Philosophy of Science and Logic (HPS+Logic)",
+    "window": "15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7022/#registration"
+  },
+  {
+    "id": "social:TU Dortmund University",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "TU Dortmund University",
+    "programme": "Religion, Ethics, and Politics",
+    "window": "15 January",
+    "notes": "Summer semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8559/#registration"
+  },
+  {
+    "id": "social:Technical University of Munich",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "Technical University of Munich",
+    "programme": "Data & Society (MSc)",
+    "window": "1 October - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10383/#registration"
+  },
+  {
+    "id": "social:Trier University",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "Trier University",
+    "programme": "Master of Arts in Anglophone Literatures and Media",
+    "window": "15 January 2027",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9727/#registration"
+  },
+  {
+    "id": "social:University of Konstanz",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "University of Konstanz",
+    "programme": "Anthropology and Sociology (Master of Arts)",
+    "window": "25 November - 15 January",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4778/#registration"
+  },
+  {
+    "id": "social:University of Passau",
+    "category": "social",
+    "deadline": "2027-01-15",
+    "university": "University of Passau",
+    "programme": "Master of Arts in Intercultural Management Studies",
+    "window": "1 November - 15 January",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4017/#registration"
+  },
+  {
+    "id": "social:International Psychoanalytic University Berlin",
+    "category": "social",
+    "deadline": "2027-01-31",
+    "university": "International Psychoanalytic University Berlin",
+    "programme": "Erasmus Mundus Joint Master's Programme in Social Psychology of Transformation (SPOT)",
+    "window": "1 October 2026–31 January 2027",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9866/#registration"
+  },
+  {
+    "id": "social:Eberswalde University for Sustainable Development",
+    "category": "social",
+    "deadline": "2027-02-15",
+    "university": "Eberswalde University for Sustainable Development",
+    "programme": "Global Change Management (GCM)",
+    "window": "16 January 2027 - 15 February 2027",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3820/#registration"
+  },
+  {
+    "id": "social:Freie Universität Berlin",
+    "category": "social",
+    "deadline": "2027-02-15",
+    "university": "Freie Universität Berlin",
+    "programme": "Semitic Studies",
+    "window": "15 February",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10486/#registration"
+  },
+  {
+    "id": "social:Justus Liebig University Giessen",
+    "category": "social",
+    "deadline": "2027-02-28",
+    "university": "Justus Liebig University Giessen",
+    "programme": "Interdisciplinary Studies on Eastern Europe \\",
+    "window": "Interdisziplinäre Studien zum östlichen Europa (MA) (German Option)",
+    "notes": "1 December - 28 February | Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7603/#registration"
+  },
+  {
+    "id": "social:Leipzig University",
+    "category": "social",
+    "deadline": "2027-02-28",
+    "university": "Leipzig University",
+    "programme": "Global Studies with a Special Emphasis on Peace and Security in Africa",
+    "window": "15 October - 28 February",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11133/#registration"
+  },
+  {
+    "id": "social:Johannes Gutenberg University Mainz",
+    "category": "social",
+    "deadline": "2027-03-01",
+    "university": "Johannes Gutenberg University Mainz",
+    "programme": "MA Cultural Studies",
+    "window": "1 March",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10660/#registration"
+  },
+  {
+    "id": "social:Leuphana University Lüneburg",
+    "category": "social",
+    "deadline": "2027-03-01",
+    "university": "Leuphana University Lüneburg",
+    "programme": "International Joint Master of Research in Work and Organisational Psychology",
+    "window": "1 March",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5415/#registration"
+  },
+  {
+    "id": "social:Ludwig-Maximilians-Universität München",
+    "category": "social",
+    "deadline": "2027-03-01",
+    "university": "Ludwig-Maximilians-Universität München",
+    "programme": "MSc Psychology: Learning Sciences and Human Development",
+    "window": "15 January - 1 March",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4205/#registration"
+  },
+  {
+    "id": "social:RWTH Aachen University",
+    "category": "social",
+    "deadline": "2027-03-01",
+    "university": "RWTH Aachen University",
+    "programme": "Master of Public Administration in European Studies (MPA-ES)",
+    "window": "2 December - 1 March",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5624/#registration"
+  },
+  {
+    "id": "social:University of Cologne",
+    "category": "social",
+    "deadline": "2027-03-01",
+    "university": "University of Cologne",
+    "programme": "Master of Arts in Social and Cultural Anthropology",
+    "window": "1 December - 1 March",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9656/#registration"
+  },
+  {
+    "id": "social:Friedensau Adventist University",
+    "category": "social",
+    "deadline": "2027-03-15",
+    "university": "Friedensau Adventist University",
+    "programme": "Master of Arts in Development Studies",
+    "window": "15 November - 15 March",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9135/#registration"
+  },
+  {
+    "id": "social:University of Augsburg",
+    "category": "social",
+    "deadline": "2027-03-15",
+    "university": "University of Augsburg",
+    "programme": "Ibero-Romance Cultural Studies",
+    "window": "15 March",
+    "notes": "Summer semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11244/#registration"
+  },
+  {
+    "id": "social:Goethe University Frankfurt",
+    "category": "social",
+    "deadline": "2027-03-24",
+    "university": "Goethe University Frankfurt",
+    "programme": "Master of Arts Anthropology and its Franco-German Perspectives",
+    "window": "24 March",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6899/#registration"
+  },
+  {
+    "id": "social:Humboldt-Universität zu Berlin",
+    "category": "social",
+    "deadline": "2027-03-31",
+    "university": "Humboldt-Universität zu Berlin",
+    "programme": "GET MA — Global and European Transformations Master's",
+    "window": "end of March",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3915/#registration"
+  },
+  {
+    "id": "social:University of Hamburg",
+    "category": "social",
+    "deadline": "2027-03-31",
+    "university": "University of Hamburg",
+    "programme": "Communication and Journalism Research for a Sustainable Society",
+    "window": "15 February - 31 March",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10434/#registration"
+  },
+  {
+    "id": "social:University of Kassel",
+    "category": "social",
+    "deadline": "2027-03-31",
+    "university": "University of Kassel",
+    "programme": "Labour Policies and Globalisation",
+    "window": "1 December - 31 March",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3817/#registration"
+  },
+  {
+    "id": "social:Osnabrück University of Applied Sciences",
+    "category": "social",
+    "deadline": "2027-04-01",
+    "university": "Osnabrück University of Applied Sciences",
+    "programme": "Management in Non-Profit Organisations",
+    "window": "1 February to 1 April",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9066/#registration"
+  },
+  {
+    "id": "social:University of Mannheim",
+    "category": "social",
+    "deadline": "2027-04-01",
+    "university": "University of Mannheim",
+    "programme": "Master of Arts in Sociology",
+    "window": "1 April",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4716/#registration"
+  },
+  {
+    "id": "social:ASH Berlin",
+    "category": "social",
+    "deadline": "2027-04-15",
+    "university": "ASH Berlin",
+    "programme": "MA Social Work as a Human Rights Profession (MA-SWHR)",
+    "window": "1 December - 15 April",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4467/#registration"
+  },
+  {
+    "id": "social:RPTU University Kaiserslautern-Landau",
+    "category": "social",
+    "deadline": "2027-04-30",
+    "university": "RPTU University Kaiserslautern-Landau",
+    "programme": "Master of Science in Cognitive Science",
+    "window": "1 March - 30 April",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4486/#registration"
+  },
+  {
+    "id": "social:University of Oldenburg",
+    "category": "social",
+    "deadline": "2027-04-30",
+    "university": "University of Oldenburg",
+    "programme": "Research Master's in Neurocognitive Psychology",
+    "window": "15 March - 30 April",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4712/#registration"
+  },
+  {
+    "id": "social:University of Siegen",
+    "category": "social",
+    "deadline": "2027-04-30",
+    "university": "University of Siegen",
+    "programme": "Human Computer Interaction (HCI)",
+    "window": "1 April - 30 April",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4686/#registration"
+  },
+  {
+    "id": "social:Hertie School",
+    "category": "social",
+    "deadline": "2027-05-01",
+    "university": "Hertie School",
+    "programme": "Master of Data Science and AI for Public Policy",
+    "window": "1 May",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7169/#registration"
+  },
+  {
+    "id": "social:Anhalt University of Applied Sciences",
+    "category": "social",
+    "deadline": "2027-05-15",
+    "university": "Anhalt University of Applied Sciences",
+    "programme": "COOP Design Research MSc",
+    "window": "15 December - 15 May",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4474/#registration"
+  },
+  {
+    "id": "social:Bauhaus-Universität Weimar",
+    "category": "social",
+    "deadline": "2027-05-15",
+    "university": "Bauhaus-Universität Weimar",
+    "programme": "European Urban Studies (EUS)",
+    "window": "15 May",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3679/#registration"
+  },
+  {
+    "id": "social:Brandenburg University of Technology Cottbus-Senftenberg",
+    "category": "social",
+    "deadline": "2027-05-15",
+    "university": "Brandenburg University of Technology Cottbus-Senftenberg",
+    "programme": "Transformation Studies",
+    "window": "1 March - 15 May",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9256/#registration"
+  },
+  {
+    "id": "social:Catholic University of Eichstätt-Ingolstadt",
+    "category": "social",
+    "deadline": "2027-05-15",
+    "university": "Catholic University of Eichstätt-Ingolstadt",
+    "programme": "Business and Psychology",
+    "window": "15 May",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7004/#registration"
+  },
+  {
+    "id": "social:Ulm University",
+    "category": "social",
+    "deadline": "2027-05-15",
+    "university": "Ulm University",
+    "programme": "Cognitive Systems (Master of Science)",
+    "window": "1 April - 15 May",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4581/#registration"
+  },
+  {
+    "id": "social:University of Tübingen",
+    "category": "social",
+    "deadline": "2027-05-15",
+    "university": "University of Tübingen",
+    "programme": "Comparative and Middle East Politics and Society (CMEPS)",
+    "window": "1 February - 15 May",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10436/#registration"
+  },
+  {
+    "id": "social:Westsächsische Hochschule Zwickau - University of Applied Sciences Zwickau",
+    "category": "social",
+    "deadline": "2027-05-15",
+    "university": "Westsächsische Hochschule Zwickau - University of Applied Sciences Zwickau",
+    "programme": "Trinational Master's: Regional and European Project Management",
+    "window": "15 May",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4753/#registration"
+  },
+  {
+    "id": "social:EBS Universität für Wirtschaft und Recht",
+    "category": "social",
+    "deadline": "2027-05-30",
+    "university": "EBS Universität für Wirtschaft und Recht",
+    "programme": "Master's in International Law, Politics and Economics (LLM)",
+    "window": "30 May",
+    "notes": "Non-EU, recommended date, not a hard deadline",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11265/#registration"
+  },
+  {
+    "id": "social:FAU Erlangen-Nürnberg",
+    "category": "social",
+    "deadline": "2027-05-31",
+    "university": "FAU Erlangen-Nürnberg",
+    "programme": "Master of Arts in Human Rights",
+    "window": "15 February - 31 May",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4588/#registration"
+  },
+  {
+    "id": "social:Friedrich Schiller University Jena",
+    "category": "social",
+    "deadline": "2027-05-31",
+    "university": "Friedrich Schiller University Jena",
+    "programme": "European Languages, Cultures and Societies in Contact",
+    "window": "1 April - 31 May",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11042/#registration"
+  },
+  {
+    "id": "social:University of Technology Nuremberg",
+    "category": "social",
+    "deadline": "2027-05-31",
+    "university": "University of Technology Nuremberg",
+    "programme": "Human and Artificial Intelligence (MSc / MA)",
+    "window": "1 March - 31 May",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9892/#registration"
+  },
+  {
+    "id": "social:University of Regensburg",
+    "category": "social",
+    "deadline": "2027-06-01",
+    "university": "University of Regensburg",
+    "programme": "Master's in European Studies",
+    "window": "1 June",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5661/#registration"
+  },
+  {
+    "id": "social:Fulda University of Applied Sciences",
+    "category": "social",
+    "deadline": "2027-06-15",
+    "university": "Fulda University of Applied Sciences",
+    "programme": "Human Rights Studies in Politics, Law and Society",
+    "window": "15 June",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4885/#registration"
+  },
+  {
+    "id": "social:Osnabrück University",
+    "category": "social",
+    "deadline": "2027-06-15",
+    "university": "Osnabrück University",
+    "programme": "MA Conflict Studies and Peacebuilding",
+    "window": "1 April - 15 June",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7689/#registration"
+  },
+  {
+    "id": "social:Saarland University",
+    "category": "social",
+    "deadline": "2027-06-15",
+    "university": "Saarland University",
+    "programme": "Master of Science in Educational Technology (EduTech)",
+    "window": "17 May 2027 - 15 June 2027",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4397/#registration"
+  },
+  {
+    "id": "social:University of Bayreuth",
+    "category": "social",
+    "deadline": "2027-06-15",
+    "university": "University of Bayreuth",
+    "programme": "Global Food, Nutrition and Health (MSc)",
+    "window": "1 March - 15 June",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6928/#registration"
+  },
+  {
+    "id": "social:University of Witten/Herdecke",
+    "category": "social",
+    "deadline": "2027-06-15",
+    "university": "University of Witten/Herdecke",
+    "programme": "PPE – Philosophy, Politics and Economics (Master of Arts)",
+    "window": "15 June",
+    "notes": "Applicant group not stated, priority deadline",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5377/#registration"
+  },
+  {
+    "id": "social:University of Bamberg",
+    "category": "social",
+    "deadline": "2027-06-21",
+    "university": "University of Bamberg",
+    "programme": "Double MA in Political Science",
+    "window": "21 June",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4436/#registration"
+  },
+  {
+    "id": "social:University of Applied Sciences Potsdam",
+    "category": "social",
+    "deadline": "2027-06-30",
+    "university": "University of Applied Sciences Potsdam",
+    "programme": "Sustainable Social Work: Child/hood and Family",
+    "window": "end of June",
+    "notes": "Applicant group not stated",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10634/#registration"
+  },
+  {
+    "id": "social:Heilbronn University of Applied Sciences",
+    "category": "social",
+    "deadline": "2027-07-15",
+    "university": "Heilbronn University of Applied Sciences",
+    "programme": "Intercultural Arts Management",
+    "window": "15 July",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11058/#registration"
+  },
+  {
+    "id": "social:Marburg University",
+    "category": "social",
+    "deadline": "2027-07-15",
+    "university": "Marburg University",
+    "programme": "International Political Economy (MSc Double Degree)",
+    "window": "15 July",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4674/#registration"
+  },
+  {
+    "id": "social:University of Bonn",
+    "category": "social",
+    "deadline": "2027-07-15",
+    "university": "University of Bonn",
+    "programme": "Strategy and International Security (MSIS)",
+    "window": "15 July",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9112/#registration"
+  },
+  {
+    "id": "social:University of Duisburg-Essen",
+    "category": "social",
+    "deadline": "2027-07-15",
+    "university": "University of Duisburg-Essen",
+    "programme": "Master of Arts in Contemporary East Asian Studies (MA CEAS)",
+    "window": "1 May - 15 July",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3861/#registration"
+  },
+  {
+    "id": "social:University of Erfurt",
+    "category": "social",
+    "deadline": "2027-07-15",
+    "university": "University of Erfurt",
+    "programme": "Master of Public Policy (MPP) at the Willy Brandt School of Public Policy",
+    "window": "15 July",
+    "notes": "Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3726/#registration"
+  },
+  {
+    "id": "social:University of Münster",
+    "category": "social",
+    "deadline": "2027-07-15",
+    "university": "University of Münster",
+    "programme": "Knowledge and Communication",
+    "window": "15 July",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9998/#registration"
+  },
+  {
+    "id": "social:Zeppelin University",
+    "category": "social",
+    "deadline": "2027-08-05",
+    "university": "Zeppelin University",
+    "programme": "Master of Arts in International Relations & Global Politics \\",
+    "window": "IRGP",
+    "notes": "5 August | Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7890/#registration"
+  },
+  {
+    "id": "social:Europa-Universität Flensburg",
+    "category": "social",
+    "deadline": "2027-08-15",
+    "university": "Europa-Universität Flensburg",
+    "programme": "MA Culture – Language – Media (Kultur – Sprache – Medien, KSM)",
+    "window": "1 December - 15 August",
+    "notes": "Winter semester, Non-EU",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6136/#registration"
+  },
+  {
+    "id": "social:Hochschule München University of Applied Sciences",
+    "category": "social",
+    "deadline": "2027-08-15",
+    "university": "Hochschule München University of Applied Sciences",
+    "programme": "Digital and Intercultural Communication",
+    "window": "2 May - 15 August",
+    "notes": "Winter semester, All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11200/#registration"
+  },
+  {
+    "id": "social:International University SDI München",
+    "category": "social",
+    "deadline": "2027-10-15",
+    "university": "International University SDI München",
+    "programme": "Translation",
+    "window": "15 October",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10574/#registration"
+  }
+]

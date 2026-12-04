@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Master's Application Tracker</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#171a21">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Applications">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Applications</h1>
+  <div class="controls">
+    <label>Status
+      <select id="statusFilter">
+        <option value="all">All</option>
+        <option value="not_started">Not started</option>
+        <option value="in_progress">In progress</option>
+        <option value="submitted">Submitted</option>
+        <option value="accepted">Accepted</option>
+        <option value="rejected">Rejected</option>
+      </select>
+    </label>
+    <span id="count" class="count"></span>
+  </div>
+</header>
+<nav class="tabs">
+  <button class="tab active" data-category="engineering">Programming</button>
+  <button class="tab" data-category="social">Socio</button>
+</nav>
+<main id="list"></main>
+<template id="rowTemplate">
+  <article class="card">
+    <div class="card-main">
+      <div class="deadline">
+        <span class="date"></span>
+        <span class="badge"></span>
+      </div>
+      <div class="info">
+        <h2 class="university"></h2>
+        <p class="programme"></p>
+        <p class="meta">
+          <span class="window"></span>
+          <span class="notes"></span>
+          <a class="req-link" target="_blank" rel="noopener">Requirements</a>
+        </p>
+      </div>
+    </div>
+    <div class="card-side">
+      <select class="status-select">
+        <option value="not_started">Not started</option>
+        <option value="in_progress">In progress</option>
+        <option value="submitted">Submitted</option>
+        <option value="accepted">Accepted</option>
+        <option value="rejected">Rejected</option>
+      </select>
+    </div>
+  </article>
+</template>
+<script src="app.js"></script>
+</body>
+</html>
