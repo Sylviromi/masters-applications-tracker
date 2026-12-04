@@ -4,6 +4,7 @@ const list = document.getElementById("list");
 const template = document.getElementById("rowTemplate");
 const tabs = document.querySelectorAll(".tab");
 const statusFilter = document.getElementById("statusFilter");
+const showOverdue = document.getElementById("showOverdue");
 const countEl = document.getElementById("count");
 
 let rows = [];
@@ -45,8 +46,10 @@ function render() {
 
   const visible = rows
     .map((r) => ({ ...r, status: statuses[r.id] || "not_started" }))
+    .map((r) => ({ ...r, urgency: urgency(r.deadline, r.status) }))
     .filter((r) => r.category === activeCategory)
     .filter((r) => (status === "all" || r.status === status))
+    .filter((r) => showOverdue.checked || r.urgency !== "overdue")
     .sort((a, b) => a.deadline.localeCompare(b.deadline));
 
   list.innerHTML = "";
@@ -63,7 +66,7 @@ function render() {
   for (const r of visible) {
     const node = template.content.cloneNode(true);
     const card = node.querySelector(".card");
-    const level = urgency(r.deadline, r.status);
+    const level = r.urgency;
     card.classList.add(`status-${r.status}`);
 
     node.querySelector(".date").textContent = formatDate(r.deadline);
@@ -97,6 +100,7 @@ for (const tab of tabs) {
 }
 
 statusFilter.addEventListener("change", render);
+showOverdue.addEventListener("change", render);
 
 fetch("data.json")
   .then((res) => res.json())

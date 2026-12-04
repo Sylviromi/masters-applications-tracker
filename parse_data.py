@@ -36,6 +36,8 @@ def parse():
             continue
         day, mon, year, university, programme, window, notes, url = m.groups()
         deadline = f"{year}-{MONTHS[mon]:02d}-{int(day):02d}"
+        if "Summer semester" in notes:
+            continue  # user only applies for winter semester intakes
         rows.append({
             "id": f"{category}:{university}",
             "category": category,
@@ -51,7 +53,7 @@ def parse():
 
 if __name__ == "__main__":
     rows = parse()
-    assert len(rows) >= 170, f"expected ~185 dated rows, got {len(rows)}"
+    assert len(rows) >= 100, f"expected >100 non-summer rows, got {len(rows)}"
     OUT.write_text(json.dumps(rows, indent=2, ensure_ascii=False))
     eng = sum(1 for r in rows if r["category"] == "engineering")
     soc = sum(1 for r in rows if r["category"] == "social")

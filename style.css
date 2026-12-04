@@ -76,6 +76,20 @@ select {
   gap: 10px;
 }
 
+.overdue-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.overdue-toggle input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+}
+
 .tabs {
   display: flex;
   flex: 1;
