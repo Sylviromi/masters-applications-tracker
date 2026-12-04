@@ -1958,5 +1958,115 @@
     "window": "",
     "notes": "Winter intake advertised, but no usable date on DAAD",
     "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7025/#registration"
+  },
+  {
+    "id": "engineering:Esslingen University of Applied Sciences",
+    "category": "engineering",
+    "university": "Esslingen University of Applied Sciences",
+    "deadline": "2027-03-31",
+    "programme": "Automotive Systems",
+    "window": "",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5423/#registration"
+  },
+  {
+    "id": "engineering:FH Münster University of Applied Sciences",
+    "category": "engineering",
+    "university": "FH Münster University of Applied Sciences",
+    "deadline": null,
+    "programme": "Master in Chemical Engineering (MSc)",
+    "window": "",
+    "notes": "This programme has no deadline.",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3969/#registration"
+  },
+  {
+    "id": "engineering:Flensburg University of Applied Sciences",
+    "category": "engineering",
+    "university": "Flensburg University of Applied Sciences",
+    "deadline": "2027-07-01",
+    "programme": "Wind Energy Engineering",
+    "window": "",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11121/#registration"
+  },
+  {
+    "id": "engineering:Harz University of Applied Sciences",
+    "category": "engineering",
+    "university": "Harz University of Applied Sciences",
+    "deadline": "2027-12-15",
+    "programme": "Technology and Innovation Management",
+    "window": "",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9682/#registration"
+  },
+  {
+    "id": "engineering:Hochschule Wismar - University of Applied Sciences, Technology, Business and Design",
+    "category": "engineering",
+    "university": "Hochschule Wismar - University of Applied Sciences, Technology, Business and Design",
+    "deadline": "2027-07-15",
+    "programme": "Master Marine Engineering (Double Degree)",
+    "window": "",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6336/#registration"
+  },
+  {
+    "id": "engineering:Landshut University of Applied Sciences",
+    "category": "engineering",
+    "university": "Landshut University of Applied Sciences",
+    "deadline": "2027-07-15",
+    "programme": "Process Management and Resource Efficiency",
+    "window": "",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11139/#registration"
+  },
+  {
+    "id": "engineering:Merseburg University of Applied Sciences",
+    "category": "engineering",
+    "university": "Merseburg University of Applied Sciences",
+    "deadline": "2027-06-15",
+    "programme": "Master of Science in Polymer Materials Science",
+    "window": "",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11196/#registration"
+  },
+  {
+    "id": "engineering:Ostfalia University of Applied Sciences - Hochschule Braunschweig/Wolfenbüttel",
+    "category": "engineering",
+    "university": "Ostfalia University of Applied Sciences - Hochschule Braunschweig/Wolfenbüttel",
+    "deadline": "2027-05-15",
+    "programme": "Automotive Service Technology and Processes (ASTP)",
+    "window": "",
+    "notes": "Official deadline 15 May, later applications may be accepted on remaining capacity",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9187/#registration"
+  },
+  {
+    "id": "engineering:Technical University of Applied Sciences Wildau",
+    "category": "engineering",
+    "university": "Technical University of Applied Sciences Wildau",
+    "deadline": "2027-06-15",
+    "programme": "Photonics",
+    "window": "",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10598/#registration"
+  },
+  {
+    "id": "engineering:Technical University of Applied Sciences Würzburg-Schweinfurt (THWS)",
+    "category": "engineering",
+    "university": "Technical University of Applied Sciences Würzburg-Schweinfurt (THWS)",
+    "deadline": "2027-06-15",
+    "programme": "MEng in Business Engineering",
+    "window": "",
+    "notes": "All countries",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8604/#registration"
+  },
+  {
+    "id": "engineering:Technische Universität Berlin",
+    "category": "engineering",
+    "university": "Technische Universität Berlin",
+    "deadline": "2027-05-15",
+    "programme": "Process Energy and Environmental Systems Engineering (PEESE)",
+    "window": "",
+    "notes": "All countries, via uni-assist",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9788/#registration"
   }
 ]
