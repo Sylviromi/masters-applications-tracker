@@ -109,12 +109,9 @@ fetch("data.json")
     render();
   });
 
+// Registering sw.js lets any previously-installed worker discover the
+// kill-switch version and unregister itself (see sw.js). Once no worker
+// is registered anymore, this call is a no-op forever.
 if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("sw.js");
-  let reloaded = false;
-  navigator.serviceWorker.addEventListener("controllerchange", () => {
-    if (reloaded) return;
-    reloaded = true;
-    location.reload();
-  });
+  navigator.serviceWorker.register("sw.js").catch(() => {});
 }
