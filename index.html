@@ -14,26 +14,26 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>Applications</h1>
-  <div class="controls">
-    <label>Status
-      <select id="statusFilter">
-        <option value="all">All</option>
-        <option value="not_started">Not started</option>
-        <option value="in_progress">In progress</option>
-        <option value="submitted">Submitted</option>
-        <option value="accepted">Accepted</option>
-        <option value="rejected">Rejected</option>
-      </select>
-    </label>
+<header class="appbar">
+  <div class="appbar-top">
+    <h1>Applications</h1>
     <span id="count" class="count"></span>
   </div>
+  <div class="toolbar">
+    <nav class="tabs">
+      <button class="tab active" data-category="engineering">Programming</button>
+      <button class="tab" data-category="social">Socio</button>
+    </nav>
+    <select id="statusFilter" aria-label="Filter by status">
+      <option value="all">All statuses</option>
+      <option value="not_started">Not started</option>
+      <option value="in_progress">In progress</option>
+      <option value="submitted">Submitted</option>
+      <option value="accepted">Accepted</option>
+      <option value="rejected">Rejected</option>
+    </select>
+  </div>
 </header>
-<nav class="tabs">
-  <button class="tab active" data-category="engineering">Programming</button>
-  <button class="tab" data-category="social">Socio</button>
-</nav>
 <main id="list"></main>
 <template id="rowTemplate">
   <article class="card">
