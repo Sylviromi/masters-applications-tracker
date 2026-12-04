@@ -107,4 +107,10 @@ fetch("data.json")
 
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js");
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (reloaded) return;
+    reloaded = true;
+    location.reload();
+  });
 }
