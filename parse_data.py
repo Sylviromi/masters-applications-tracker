@@ -1,22 +1,29 @@
 #!/usr/bin/env python3
-"""Parse application-deadlines-2027.md into data.json for the tracker app.
+"""Parse application-deadlines-winter-2027.md into data.json for the tracker app.
 
-shortcut: only reads application-deadlines-2027.md (the all-deadlines view),
-not application-deadlines-winter-2027.md, since the latter is a winter-only
-subset of the same universities/deadlines. Re-run if the source file changes.
+Uses the winter-only file, not application-deadlines-2027.md (all intakes).
+The all-intake file picks each university's single *nearest* deadline across
+both intakes, which for some universities (e.g. TU Munich) is a summer-only
+programme even though the university also runs real winter-intake
+programmes — so text-filtering "Summer semester" out of that file silently
+drops universities that do have a winter option. The winter file is
+pre-vetted per university for genuine winter availability and explicitly
+distinguishes "summer-only, drop" from "winter intake exists, just no
+parseable date" in its own text, which this parser reads rather than
+re-deriving.
 """
 import json
 import re
 from pathlib import Path
 
-SRC = Path("/mnt/Projects/masters-germany/application-deadlines-2027.md")
+SRC = Path("/mnt/Projects/masters-germany/application-deadlines-winter-2027.md")
 OUT = Path(__file__).parent / "data.json"
 
 MONTHS = {m: i for i, m in enumerate(
     "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
 
 SECTION_RE = re.compile(r"^## \d+\. (Engineering.*|Social Sciences)$")
-NO_DEADLINE_HEADER_RE = re.compile(r"^### No fixed deadline found$")
+NO_DEADLINE_HEADER_RE = re.compile(r"^### No winter-semester deadline found$")
 ROW_RE = re.compile(
     r"^\|\s*\d+\s*\|\s*\*\*(\d{1,2}) (\w{3}) (\d{4})\*\*\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|"
     r"\s*(.+?)\s*\|\s*(.+?)\s*\|\s*\[Requirements\]\((.+?)\)\s*\|$"
@@ -49,8 +56,6 @@ def parse():
             if not m:
                 continue
             day, mon, year, university, programme, window, notes, url = m.groups()
-            if "Summer semester" in notes:
-                continue  # user only applies for winter semester intakes
             row = {
                 "id": f"{category}:{university}",
                 "category": category,
@@ -65,7 +70,9 @@ def parse():
             m = NO_DEADLINE_ROW_RE.match(line)
             if not m:
                 continue
-            university, programme, daad_notes, url = m.groups()
+            university, programme, reason, url = m.groups()
+            if "Summer-only" in reason:
+                continue  # user only applies for winter semester intakes
             row = {
                 "id": f"{category}:{university}",
                 "category": category,
@@ -73,7 +80,7 @@ def parse():
                 "university": university,
                 "programme": programme,
                 "window": "",
-                "notes": daad_notes.replace(" · ", ", "),
+                "notes": reason,
                 "requirements_url": url,
             }
 
@@ -86,10 +93,10 @@ def parse():
 
 if __name__ == "__main__":
     rows = parse()
-    assert len(rows) >= 100, f"expected >100 rows, got {len(rows)}"
+    assert len(rows) >= 150, f"expected >150 rows, got {len(rows)}"
     no_deadline = sum(1 for r in rows if r["deadline"] is None)
-    assert no_deadline == 17, f"expected 17 no-fixed-deadline rows, got {no_deadline}"
+    assert no_deadline == 17, f"expected 17 rolling (no-date, non-summer-only) rows, got {no_deadline}"
     OUT.write_text(json.dumps(rows, indent=2, ensure_ascii=False))
     eng = sum(1 for r in rows if r["category"] == "engineering")
     soc = sum(1 for r in rows if r["category"] == "social")
-    print(f"wrote {len(rows)} rows ({eng} engineering, {soc} social, {no_deadline} with no fixed deadline) to {OUT}")
+    print(f"wrote {len(rows)} rows ({eng} engineering, {soc} social, {no_deadline} rolling) to {OUT}")
