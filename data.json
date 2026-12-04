@@ -520,6 +520,156 @@
     "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6213/#registration"
   },
   {
+    "id": "engineering:Europa-Universität Flensburg",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Europa-Universität Flensburg",
+    "programme": "Sustainable Energy and Development (SEDev)",
+    "window": "",
+    "notes": "Deadline is published on the programme website",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6085/#registration"
+  },
+  {
+    "id": "engineering:Heinrich Heine University Düsseldorf",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Heinrich Heine University Düsseldorf",
+    "programme": "Artificial Intelligence and Data Science",
+    "window": "",
+    "notes": "Deadline is published on the programme website",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6937/#registration"
+  },
+  {
+    "id": "engineering:Hochschule Fresenius - University of Applied Sciences",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Hochschule Fresenius - University of Applied Sciences",
+    "programme": "Computer Science (MSc)",
+    "window": "",
+    "notes": "No deadline listed (rolling / enquire with the university)",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9953/#registration"
+  },
+  {
+    "id": "engineering:Humboldt-Universität zu Berlin",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Humboldt-Universität zu Berlin",
+    "programme": "Master of Science in Information Systems",
+    "window": "",
+    "notes": "Deadline is published on the programme website",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10491/#registration"
+  },
+  {
+    "id": "engineering:International School of Management (ISM)",
+    "category": "engineering",
+    "deadline": null,
+    "university": "International School of Management (ISM)",
+    "programme": "Master Business Intelligence & Data Science",
+    "window": "",
+    "notes": "No deadline listed (rolling / enquire with the university)",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6238/#registration"
+  },
+  {
+    "id": "engineering:Karlsruhe Institute of Technology",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Karlsruhe Institute of Technology",
+    "programme": "Information Systems Engineering and Management (MSc, Executive) at HECTOR School",
+    "window": "",
+    "notes": "No deadline listed (rolling / enquire with the university)",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4553/#registration"
+  },
+  {
+    "id": "engineering:Marburg University",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Marburg University",
+    "programme": "Business Informatics (MSc)",
+    "window": "",
+    "notes": "Deadline is published on the programme website",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9043/#registration"
+  },
+  {
+    "id": "engineering:Nürtingen-Geislingen University",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Nürtingen-Geislingen University",
+    "programme": "Digital Business Management (Master of Science)",
+    "window": "",
+    "notes": "No deadline listed (rolling / enquire with the university)",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9267/#registration"
+  },
+  {
+    "id": "engineering:OWL University of Applied Sciences and Arts",
+    "category": "engineering",
+    "deadline": null,
+    "university": "OWL University of Applied Sciences and Arts",
+    "programme": "Information Technology",
+    "window": "",
+    "notes": "No fixed deadline could be read from the DAAD page",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3632/#registration"
+  },
+  {
+    "id": "engineering:SRH University",
+    "category": "engineering",
+    "deadline": null,
+    "university": "SRH University",
+    "programme": "Applied Computer Science (MSc)",
+    "window": "",
+    "notes": "No deadline listed (rolling / enquire with the university)",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3981/#registration"
+  },
+  {
+    "id": "engineering:Technische Hochschule Köln - University of Applied Sciences",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Technische Hochschule Köln - University of Applied Sciences",
+    "programme": "Automation & IT (Master of Engineering)",
+    "window": "",
+    "notes": "Deadline is published on the programme website",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3961/#registration"
+  },
+  {
+    "id": "engineering:Technische Universität Ilmenau",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Technische Universität Ilmenau",
+    "programme": "Data Science (MSc)",
+    "window": "",
+    "notes": "Deadline is published on the programme website",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10469/#registration"
+  },
+  {
+    "id": "engineering:Trier University of Applied Sciences",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Trier University of Applied Sciences",
+    "programme": "Interdisciplinary Engineering",
+    "window": "",
+    "notes": "Deadline is published on the programme website",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8524/#registration"
+  },
+  {
+    "id": "engineering:Ulm University of Applied Sciences",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Ulm University of Applied Sciences",
+    "programme": "Intelligent Systems (ISY)",
+    "window": "",
+    "notes": "No deadline listed (rolling / enquire with the university)",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4728/#registration"
+  },
+  {
+    "id": "engineering:Westsächsische Hochschule Zwickau - University of Applied Sciences Zwickau",
+    "category": "engineering",
+    "deadline": null,
+    "university": "Westsächsische Hochschule Zwickau - University of Applied Sciences Zwickau",
+    "programme": "Business in a Digital World (MBA)",
+    "window": "",
+    "notes": "No deadline listed (rolling / enquire with the university)",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7142/#registration"
+  },
+  {
     "id": "social:Heidelberg University",
     "category": "social",
     "deadline": "2026-11-15",
@@ -1058,5 +1208,25 @@
     "window": "15 October",
     "notes": "All countries",
     "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10574/#registration"
+  },
+  {
+    "id": "social:International School of Management (ISM)",
+    "category": "social",
+    "deadline": null,
+    "university": "International School of Management (ISM)",
+    "programme": "Master's in Psychology & Management",
+    "window": "",
+    "notes": "No deadline listed (rolling / enquire with the university)",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11235/#registration"
+  },
+  {
+    "id": "social:Technical University of Darmstadt",
+    "category": "social",
+    "deadline": null,
+    "university": "Technical University of Darmstadt",
+    "programme": "Cognitive Science",
+    "window": "",
+    "notes": "Deadline is published on the programme website",
+    "requirements_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7025/#registration"
   }
 ]

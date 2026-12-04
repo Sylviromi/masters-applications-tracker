@@ -28,6 +28,7 @@ function urgency(deadline, status) {
   if (status === "submitted" || status === "accepted" || status === "rejected") {
     return "done";
   }
+  if (deadline === null) return "rolling";
   const days = (new Date(deadline) - new Date(new Date().toDateString())) / 86400000;
   if (days < 0) return "overdue";
   if (days <= 14) return "urgent";
@@ -35,6 +36,7 @@ function urgency(deadline, status) {
 }
 
 function formatDate(iso) {
+  if (iso === null) return "Rolling / no fixed deadline";
   return new Date(iso + "T00:00:00").toLocaleDateString(undefined, {
     day: "numeric", month: "short", year: "numeric",
   });
@@ -50,7 +52,7 @@ function render() {
     .filter((r) => r.category === activeCategory)
     .filter((r) => (status === "all" || r.status === status))
     .filter((r) => showOverdue.checked || r.urgency !== "overdue")
-    .sort((a, b) => a.deadline.localeCompare(b.deadline));
+    .sort((a, b) => (a.deadline ?? "9999").localeCompare(b.deadline ?? "9999"));
 
   list.innerHTML = "";
   countEl.textContent = `${visible.length} of ${rows.length} universities`;
